@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm Cristian Pereira 👋
 
-<!--
-**cristianpereira248/cristianpereira248** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me
+I am a Finance student at the University of South Florida with a strong interest in financial markets, investing, and personal development. I enjoy applying what I learn in the classroom to real-world financial decisions and continuously working to improve my skill set.
 
-Here are some ideas to get you started:
+## Academic Interests
+- Finance (Wealth Management & Investment Banking)
+- Financial Planning
+- Economics and Market Analysis
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Career Goals
+My goal is to build a career in wealth management or investment banking, where I can help individuals and businesses make informed financial decisions. I am especially interested in the intersection of finance and sports, with a long-term vision of working with athletes or within the sports industry.
+
+## Skills & Tools
+- Currently learning: Python, Financial Modeling, Data Analysis
+- Tools: Microsoft Excel, Bloomberg Market Concepts (BMC)
+- Developing: Analytical thinking, problem-solving, and communication skills
+
+---
